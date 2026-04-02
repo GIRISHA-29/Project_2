@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            *{
+                margin: 10;
+                padding: 10;
+                box-sizing: border-box;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            .container
+            {
+                display: grid;
+                grid-template-areas: 
+                "header header"
+                "nav nav"
+                "image image"
+                "content sidebar"
+                "footer footer";
+                grid-template-columns: 2fr 1fr;
+                gap: 12px;
+                padding: 12px;
+                min-height: 100vh;
+                background: linear-gradient(135deg, #f6d365, #fda085);
+            }
+            .header
+            {
+                grid-area: header;
+                background: paleturquoise;
+                color:white;
+                text-align: center;
+                padding: 20px;
+                border-radius: 8px;
+            }
+            .nav {
+                 grid-area: nav;
+                 background: #6a89cc;
+                  color: white;
+                  text-align: center;
+                 padding: 15px;
+                border-radius: 8px;
+                }
+                .image-section {
+                grid-area: image;
+                text-align: center;
+                }
+
+               .image-section img {
+                width: 50%;
+                height: 500px;
+            }
+            .content
+            {
+            grid-area: content;
+            background-color: lightcoral;
+            padding: 10px;
+            border-radius: 20px;
+            }
+            .sidebar
+            {
+            grid-area: sidebar;
+            background-color: lightblue;
+            padding: 20px;
+            border-radius: 8px;
+            }
+            .footer
+            {
+                grid-area: footer;
+                background: lightpink;
+                color: white;
+                text-align: center;
+                padding: 15px;
+                border-radius: 8px;
+            }
+            .container
+            {
+                grid-template-areas: 
+                "header"
+                "nav"
+                "image"
+                "content","sidebar"
+                "footer";
+                grid-template-columns: 1fr;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <header class="header">my website</header>
+            <nav class="nav">HOME | ABOUT | GALLERY | CONTACT</nav>
+            <section class="image-section">
+                <img src="c:\Users\Girisha\Downloads\Cute-Aesthetic-iphone-Backgrounds-1.webp">
+            </section>
+            <main class="content">
+                <h2>WELCOME</h2>
+                <p>I am <u>GIRISHA</u>i am studying in <b>SKCET</b>
+                    <br>.And i am pursuing computer science and engineering.<br>I am an introvert and i love binge watching series and eat a lot of food.</p>
+            </main>
+            <aside class="sidebar">
+                <h3>sidebar</h3>
+                <p>extra links or info can go here.</p>
+            </aside>
+            <footer class="footer">@ Girisha's Website</footer>
+        </div>
+    </body>
+</html>
